@@ -1,0 +1,1 @@
+Seriously: Karen's software needs collaboration and that's what this GitHub thing does.
